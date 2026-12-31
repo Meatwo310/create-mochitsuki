@@ -1,0 +1,18 @@
+{
+  "itemGroup.create_mochitsuki": "Create: Mochitsuki",
+  "item.create_mochitsuki.mochi_dough": "もち生地",
+  "item.create_mochitsuki.incomplete_mochi": "つきかけの餅",
+  "item.create_mochitsuki.mochi": "餅",
+  "item.create_mochitsuki.grilled_mochi": "焼き餅",
+  "block.create_mochitsuki.kagami_mochi": "鏡餅",
+  "tooltip.create_mochitsuki.next_pound": "次: メカニカルプレスでつく",
+  "tooltip.create_mochitsuki.next_knead": "次: メカニカルアームでこねる",
+  "jei.create_mochitsuki.mochitsuki": "餅つき",
+  "jei.create_mochitsuki.mochitsuki.steps": "（こねる→つく）×3",
+  "create_mochitsuki.ponder.mochitsuki.header": "餅つき",
+  "create_mochitsuki.ponder.mochitsuki.text_1": "鉢の上に1ブロック空けて、メカニカルプレスを設置します",
+  "create_mochitsuki.ponder.mochitsuki.text_2": "鉢を搬入元にしたメカニカルアームを設置します",
+  "create_mochitsuki.ponder.mochitsuki.text_3": "もち生地を入れると、餅つきが始まります",
+  "create_mochitsuki.ponder.mochitsuki.text_4": "こねてつくのを、3回繰り返します",
+  "create_mochitsuki.ponder.mochitsuki.text_5": "餅が完成すると、アームが搬出先に運びます"
+}

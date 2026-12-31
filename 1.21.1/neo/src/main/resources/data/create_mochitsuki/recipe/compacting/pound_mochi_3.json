@@ -1,0 +1,17 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "type": "neoforge:components",
+      "items": "create_mochitsuki:incomplete_mochi",
+      "components": {
+        "create_mochitsuki:step": 5
+      }
+    }
+  ],
+  "results": [
+    {
+      "id": "create_mochitsuki:mochi"
+    }
+  ]
+}

@@ -11,6 +11,7 @@ import net.neoforged.fml.common.Mod;
 public class ModMain {
     public ModMain(IEventBus modEventBus, ModContainer modContainer) {
         Constants.LOGGER.debug(Constants.INITIALIZING, ModUtils.loc("1.21.1-neo"));
+        ModContent.register(modEventBus);
         PlatformConfigRegistrar.registerAll(modContainer, VersionedConfigSpec.bindAll(ModConfigs.ALL));
     }
 }

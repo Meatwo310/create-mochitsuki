@@ -1,0 +1,20 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "type": "neoforge:components",
+      "items": "create_mochitsuki:incomplete_mochi",
+      "components": {
+        "create_mochitsuki:step": 3
+      }
+    }
+  ],
+  "results": [
+    {
+      "id": "create_mochitsuki:incomplete_mochi",
+      "components": {
+        "create_mochitsuki:step": 4
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "itemGroup.create_mochitsuki": "Create: Mochitsuki",
+  "item.create_mochitsuki.mochi_dough": "Mochi Dough",
+  "item.create_mochitsuki.incomplete_mochi": "Half-Pounded Mochi",
+  "item.create_mochitsuki.mochi": "Mochi",
+  "item.create_mochitsuki.grilled_mochi": "Grilled Mochi",
+  "block.create_mochitsuki.kagami_mochi": "Kagami Mochi",
+  "tooltip.create_mochitsuki.next_pound": "Next: Pound with a Mechanical Press",
+  "tooltip.create_mochitsuki.next_knead": "Next: Knead with a Mechanical Arm",
+  "jei.create_mochitsuki.mochitsuki": "Mochitsuki",
+  "jei.create_mochitsuki.mochitsuki.steps": "(Knead → Pound) ×3",
+  "create_mochitsuki.ponder.mochitsuki.header": "Pounding Mochi",
+  "create_mochitsuki.ponder.mochitsuki.text_1": "Place a Mechanical Press above a Basin, with one block of space in between",
+  "create_mochitsuki.ponder.mochitsuki.text_2": "Place a Mechanical Arm that takes from the Basin",
+  "create_mochitsuki.ponder.mochitsuki.text_3": "Add Mochi Dough to start pounding",
+  "create_mochitsuki.ponder.mochitsuki.text_4": "Kneading and pounding repeats three times",
+  "create_mochitsuki.ponder.mochitsuki.text_5": "The Arm then delivers the finished mochi to its output"
+}

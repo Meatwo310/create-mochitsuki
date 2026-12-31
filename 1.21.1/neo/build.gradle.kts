@@ -23,6 +23,9 @@ dependencies {
     implementation("com.tterrag.registrate:Registrate:$registrateVersion")
     implementation("maven.modrinth:farmers-delight:$minecraftVersion-$farmersDelightVersion")
 
+    // Optional integration, only loaded by JEI itself
+    compileOnly("maven.modrinth:jei:$jeiVersion")
+
     // Development helpers
     "localRuntime"("maven.modrinth:jei:$jeiVersion")
     "localRuntime"("maven.modrinth:jade:$jadeVersion")

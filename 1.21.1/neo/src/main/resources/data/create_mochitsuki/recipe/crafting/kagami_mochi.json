@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "O": {
+      "tag": "c:dyes/orange"
+    },
+    "M": {
+      "item": "create_mochitsuki:mochi"
+    },
+    "P": {
+      "tag": "minecraft:planks"
+    }
+  },
+  "pattern": [
+    "MOM",
+    "MPM"
+  ],
+  "result": {
+    "id": "create_mochitsuki:kagami_mochi",
+    "count": 1
+  }
+}
