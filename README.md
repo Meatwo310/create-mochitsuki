@@ -4,6 +4,8 @@ Happy New Year! A small [Create](https://modrinth.com/mod/create) and [Farmer's 
 
 ## How to make mochi
 
+<img width="400" height="236" alt="mochitsuki" src="https://github.com/user-attachments/assets/480e71c4-ae6c-4754-989c-524af82236f2" />
+
 1. Mix Rice and water in a heated Basin.
 2. Put the dough in a Basin under a Mechanical Press, with a Mechanical Arm taking from it.
 
