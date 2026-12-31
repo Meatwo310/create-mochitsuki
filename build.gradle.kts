@@ -193,6 +193,25 @@ subprojects {
             url = uri("https://maven.parchmentmc.org")
         }
 
+        maven {
+            name = "Create"
+            url = uri("https://maven.createmod.net")
+            content {
+                includeGroup("com.simibubi.create")
+                includeGroup("net.createmod.ponder")
+                includeGroup("dev.engine-room.flywheel")
+                includeGroup("dev.engine-room.vanillin")
+            }
+        }
+
+        maven {
+            name = "Registrate"
+            url = uri("https://maven.ithundxr.dev/snapshots")
+            content {
+                includeGroup("com.tterrag.registrate")
+            }
+        }
+
 //        maven {
 //            name = "ModMaven"
 //            url = uri("https://modmaven.dev/")
